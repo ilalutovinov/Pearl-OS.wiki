@@ -37,7 +37,7 @@
 ***
 
 # **Как это работает**
-![Cover Image](https://github.com/ilalutovinov/Pearl-OS/raw/main/Documents/Cover.png)
+![Cover Image](https://github.com/ilalutovinov/Pearl-OS/raw/main/Documents/Exchange.png)
 1. Интеграция Arduino и Raspberry Pi
 Arduino UNO отвечает за сбор данных с сенсоров и управление исполнительными механизмами (например, реле). Raspberry Pi анализирует эти данные и обеспечивает управление подключенными устройствами через Dashboard.
 
