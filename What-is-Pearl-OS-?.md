@@ -1,6 +1,6 @@
 # **Peral OS - Интеграция Arduino UNO с Raspberry Pi**
 
-![Cover Image](https://github.com/ilalutovinov/Pearl-OS/raw/main/Cover.png)
+![Cover Image](https://github.com/ilalutovinov/Pearl-OS/raw/main/Documents/Cover.png)
 
 ## **Обзор проекта**
 **Peral OS** — это гибкая и масштабируемая операционная система, которая позволяет управлять различными устройствами, собирать данные с датчиков и автоматизировать процессы в домашних или промышленных условиях. Проект предназначен для создания интегрированной платформы на базе Raspberry Pi и Arduino UNO, которая поддерживает управление освещением, отоплением, охранными системами и другими функциями, ограниченными только воображением пользователя.
@@ -37,6 +37,7 @@
 ***
 
 # **Как это работает**
+![Cover Image](https://github.com/ilalutovinov/Pearl-OS/raw/main/Documents/Cover.png)
 1. Интеграция Arduino и Raspberry Pi
 Arduino UNO отвечает за сбор данных с сенсоров и управление исполнительными механизмами (например, реле). Raspberry Pi анализирует эти данные и обеспечивает управление подключенными устройствами через Dashboard.
 
